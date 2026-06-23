@@ -1,0 +1,5 @@
+Privacy Policy for Syntax Bot
+1. Data Collection: Syntax collects minimal End-User Data required for core functionality, including Discord User IDs, Server IDs, and message content processed via OpenAI's API.
+2. Data Storage: Core metrics, server configurations, and user XP levels are stored securely using MongoDB encryption. 
+3. Content Moderation: Message data is temporarily passed to OpenAI context filtering APIs for automated moderation and security monitoring. This data is not stored or trained on by third parties.
+4. Data Deletion: Server owners can request total data removal by removing the bot from their server or contacting the developer directly.
