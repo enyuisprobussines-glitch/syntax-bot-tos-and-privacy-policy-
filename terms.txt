@@ -1,0 +1,5 @@
+Terms of Service for Syntax Bot
+1. Acceptance of Terms: By adding Syntax to your server, you agree to these terms.
+2. Usage Rules: You may not use the bot to violate Discord's overall Terms of Service. Attempting to exploit the database (MongoDB) or hosting infrastructure (Render) is strictly prohibited.
+3. Service Availability: Syntax is provided "as-is." While deployed 24/7 via UptimeRobot, we are not liable for temporary service interruptions or data loss.
+4. Premium Features: Monetised or premium features are non-refundable unless specified otherwise.
